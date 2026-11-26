@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum LAB — Capítulo 3: Física Quântica</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Base compartilhada + Conteúdos + estilos de leitura -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="conteudos.css">
+  <link rel="stylesheet" href="leitura.css">
+</head>
+<body class="pagina-conteudos pagina-leitura">
+
+  <main class="stage">
+
+    <!-- Cabeçalho -->
+    <header class="topo">
+      <h1 class="topo-titulo">CAPÍTULO 3</h1>
+      <p class="topo-sub">Física Quântica: o surgimento de uma nova compreensão da natureza</p>
+      <a href="conteudos.html" class="btn-voltar"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+    </header>
+
+    <img class="mascote-caixa" src="./img/mascote-caixa.png" alt="Mascote Quantum LAB saindo de uma caixa">
+
+    <!-- Leitura + atividades -->
+    <section class="leitura" id="leitura">
+      <div class="abas" role="tablist">
+        <button type="button" class="aba ativa" role="tab" data-alvo="conteudo" aria-selected="true"><i class="fa-solid fa-book-open"></i> Conteúdo</button>
+        <button type="button" class="aba" role="tab" data-alvo="atividades" aria-selected="false"><i class="fa-solid fa-puzzle-piece"></i> Atividades</button>
+        <span class="placar" id="placar" hidden>Acertos: <b id="acertos">0</b> / 9</span>
+      </div>
+
+      <div class="leitura-corpo" id="corpo">
+        <div class="painel-aba" id="conteudo">
+          <h1 class="cap-titulo">Capítulo 3 — Física Quântica: o surgimento de uma nova compreensão da natureza</h1>
+          <h2>1. Introdução à Física Quântica</h2><p>A Física Quântica é a área da Física responsável pelo estudo dos fenômenos que ocorrem principalmente em escalas microscópicas, como o comportamento de átomos, elétrons, fótons e outras partículas.</p><p>Seu desenvolvimento ocorreu porque, no final do século XIX e no início do século XX, os modelos da Física Clássica começaram a apresentar dificuldades para explicar determinados fenômenos experimentais.</p><p>Até então, muitos cientistas acreditavam que as leis da Mecânica Clássica e do Eletromagnetismo seriam suficientes para explicar praticamente todos os fenômenos naturais.</p><p>Entretanto, algumas observações experimentais mostraram que a natureza apresentava comportamentos que não se encaixavam nas previsões dessas teorias.</p><p>Um dos problemas mais importantes estava relacionado à radiação térmica emitida pelos corpos aquecidos. A tentativa de explicar esse fenômeno levou ao surgimento de uma das primeiras ideias fundamentais da Física Quântica: a <strong>quantização da energia</strong>.</p><h2>2. Radiação térmica</h2><p>Todos os corpos que possuem temperatura acima do zero absoluto emitem radiação eletromagnética em razão de sua energia térmica.</p><p>Essa emissão recebe o nome de <strong>radiação térmica</strong>.</p><p>A radiação emitida por um corpo depende de fatores como sua temperatura e as características de sua superfície.</p><p>Um exemplo cotidiano é uma barra de metal aquecida. Inicialmente, ela pode emitir radiação principalmente na região do infravermelho. Conforme sua temperatura aumenta, pode começar a emitir uma quantidade significativa de luz visível, adquirindo uma aparência avermelhada e, em temperaturas ainda maiores, podendo apresentar coloração mais próxima do branco.</p><p>Esse fenômeno mostra que a temperatura influencia tanto a quantidade de energia emitida quanto a distribuição da radiação entre diferentes frequências.</p><h2>3. Corpo negro</h2><p>Para estudar a radiação térmica, os físicos desenvolveram um modelo ideal chamado <strong>corpo negro</strong>.</p><p>Um corpo negro é um objeto ideal capaz de absorver toda a radiação eletromagnética que incide sobre ele, independentemente da frequência ou do ângulo de incidência.</p><p>Além de absorver perfeitamente a radiação, esse corpo também é considerado um emissor ideal: sua emissão depende de sua temperatura.</p><p>O corpo negro é um modelo teórico, mas pode ser aproximado experimentalmente por uma cavidade com um pequeno orifício. A radiação que entra pelo orifício sofre sucessivas reflexões internas, sendo absorvida com grande eficiência.</p><p>O estudo desse modelo foi fundamental para compreender a relação entre temperatura e emissão de radiação.</p><h2>4. Como a radiação emitida depende da temperatura?</h2><p>Os experimentos demonstraram que, conforme a temperatura de um corpo negro aumenta, a quantidade total de energia emitida também cresce.</p><p>Essa relação é descrita pela <strong>lei de Stefan-Boltzmann</strong>.</p><p>Para a potência total emitida por um corpo negro ideal, temos:</p><div class="formula">P = σ · A · T<sup>4</sup></div><p>Nessa expressão:</p><ul><li><em>P</em> é a potência total emitida;</li><li><em>σ</em> é a constante de Stefan-Boltzmann;</li><li><em>A</em> é a área da superfície emissora;</li><li><em>T</em> é a temperatura absoluta, medida em kelvin (K).</li></ul><p>A expressão mostra que a potência emitida aumenta proporcionalmente à quarta potência da temperatura absoluta.</p><p>Isso significa que um aumento relativamente pequeno na temperatura pode provocar um crescimento muito significativo na energia emitida.</p><p>Também foi observado que, quando a temperatura aumenta, o comprimento de onda correspondente ao pico de emissão diminui.</p><p>Essa relação é descrita pela <strong>lei do deslocamento de Wien</strong>:</p><div class="formula">λ<sub>máx</sub> = <span class="frac"><span>b</span><span>T</span></span></div><p>Nessa expressão:</p><ul><li><em>λ<sub>máx</sub></em> representa o comprimento de onda correspondente ao pico de emissão;</li><li><em>b</em> é a constante de deslocamento de Wien;</li><li><em>T</em> é a temperatura absoluta do corpo.</li></ul><p>Portanto, quanto maior a temperatura de um corpo, menor será o comprimento de onda associado ao máximo de sua emissão.</p><p>É por isso que corpos muito quentes podem apresentar mudanças na coloração da luz que emitem.</p><h2>5. A tentativa de explicar a radiação do corpo negro</h2><p>Os físicos procuraram desenvolver uma explicação teórica para a distribuição da energia emitida por um corpo negro em diferentes frequências.</p><p>Uma das primeiras tentativas importantes foi baseada nas ideias da Física Clássica e ficou conhecida como <strong>lei de Rayleigh-Jeans</strong>.</p><p>Essa formulação conseguia apresentar resultados compatíveis com os experimentos em frequências relativamente baixas, mas apresentava um problema grave quando aplicada às frequências mais elevadas.</p><p>De acordo com a previsão clássica, a energia emitida pelo corpo negro aumentaria continuamente com a frequência, sem apresentar um limite adequado.</p><p>Isso significava que, conforme a frequência aumentasse, a energia prevista também cresceria indefinidamente.</p><p>A conclusão era absurda: a teoria indicava que um corpo negro deveria emitir uma quantidade infinita de energia.</p><p>Esse resultado ficou conhecido como <strong>catástrofe do ultravioleta</strong>.</p><h2>6. O problema da equipartição da energia</h2><p>A dificuldade da teoria clássica estava relacionada, entre outros fatores, ao princípio da equipartição da energia.</p><p>De acordo com esse princípio, em sistemas clássicos em equilíbrio térmico, cada grau de liberdade quadrático contribui, em média, com uma energia proporcional à temperatura.</p><p>Para cada contribuição desse tipo, a energia média é:</p><div class="formula">E = <span class="frac"><span>1</span><span>2</span></span> k T</div><p>Em sistemas que possuem duas contribuições quadráticas independentes, por exemplo, a energia média total pode ser:</p><div class="formula">E = k T</div><p>Nessa expressão:</p><ul><li><em>E</em> representa a energia média associada aos graus de liberdade considerados;</li><li><em>k</em> é a constante de Boltzmann;</li><li><em>T</em> é a temperatura absoluta.</li></ul><p>Ao aplicar o princípio da equipartição aos modos de oscilação da radiação eletromagnética dentro da cavidade do corpo negro, a Física Clássica chegava a uma distribuição de energia que não correspondia aos resultados experimentais.</p><p>O problema era especialmente grave nas frequências elevadas, levando à previsão da catástrofe do ultravioleta.</p><h2>7. A hipótese de Max Planck</h2><p>Em 1900, o físico alemão Max Planck apresentou uma solução para o problema da radiação do corpo negro.</p><p>Em vez de considerar que a energia poderia assumir qualquer valor de maneira contínua, Planck propôs que a energia associada aos osciladores responsáveis pela emissão e absorção da radiação só poderia assumir determinados valores discretos.</p><p>Essa ideia ficou conhecida como <strong>quantização da energia</strong>.</p><p>De acordo com a hipótese de Planck:</p><div class="formula">E = n · h · f</div><p>Nessa expressão:</p><ul><li><em>E</em> é a energia;</li><li><em>n</em> é um número inteiro não negativo;</li><li><em>h</em> é a constante de Planck;</li><li><em>f</em> é a frequência da radiação.</li></ul><p>A energia poderia assumir valores correspondentes a múltiplos inteiros de <em>hf</em>, em vez de variar livremente.</p><p>A constante de Planck possui valor aproximado de:</p><div class="formula">h = 6,626 × 10<sup>−34</sup> J·s</div><p>Essa proposta permitiu explicar corretamente a distribuição da radiação emitida por um corpo negro, eliminando a previsão de energia infinita nas frequências elevadas.</p><p>O trabalho de Planck marcou o início do desenvolvimento da Física Quântica.</p><h2>8. A quantização da energia e a natureza da luz</h2><p>A hipótese de Planck representou uma mudança profunda na maneira como os físicos compreendiam a energia.</p><p>Na Física Clássica, era comum tratar determinadas grandezas como contínuas, podendo assumir qualquer valor dentro de um intervalo.</p><p>A ideia de quantização mostrou que, em certos fenômenos microscópicos, a energia só pode assumir determinados valores permitidos.</p><p>Posteriormente, essa ideia foi ampliada e teve um papel fundamental no desenvolvimento da compreensão quântica da luz.</p><p>Em 1905, Albert Einstein utilizou uma ideia relacionada à quantização para explicar o <strong>efeito fotoelétrico</strong>.</p><p>Esse fenômeno ocorre quando a luz incide sobre determinados materiais e consegue provocar a emissão de elétrons.</p><p>A explicação de Einstein ajudou a demonstrar que a luz não poderia ser compreendida apenas como uma onda clássica em todos os fenômenos.</p><p>A partir desses estudos, consolidou-se a ideia de que a luz apresenta propriedades que podem ser descritas tanto por modelos ondulatórios quanto por modelos corpusculares.</p><p>Esse comportamento está relacionado à chamada <strong>dualidade onda-partícula</strong>, um dos conceitos centrais da Física Quântica.</p><h2>9. Conclusão: da Ondulatória à Física Quântica</h2><p>Ao longo destes capítulos, estudamos diferentes maneiras de compreender a propagação das ondas, o comportamento da luz e os limites das teorias clássicas.</p><p>Na Ondulatória, aprendemos que ondas transportam energia e podem ser descritas por grandezas como frequência, período, amplitude, comprimento de onda e velocidade de propagação.</p><p>Na Óptica, utilizamos esses conhecimentos para estudar a luz, sua interação com a matéria, a formação de imagens e os fenômenos relacionados às cores.</p><p>Por fim, ao estudar a radiação térmica e o problema do corpo negro, percebemos que a descrição clássica da luz e da energia não era suficiente para explicar todos os resultados experimentais.</p><p>A hipótese de Planck introduziu a ideia de quantização da energia e abriu caminho para uma nova área da Física.</p><p>Assim, a Física Quântica não surgiu para simplesmente substituir todos os conhecimentos anteriores, mas para ampliar nossa compreensão da natureza, explicando fenômenos que não podiam ser descritos adequadamente pelas teorias clássicas.</p><p>A partir daqui, podemos avançar para o estudo do efeito fotoelétrico, da dualidade onda-partícula e do comportamento dos fótons e elétrons, aprofundando a compreensão do mundo microscópico.</p>
+          <div class="rodape-aba"><button type="button" class="btn-leitura" data-alvo="atividades">Fazer as atividades <i class="fa-solid fa-arrow-right"></i></button></div>
+        </div>
+
+        <div class="painel-aba" id="atividades" hidden data-total="9">
+          <h1 class="cap-titulo">Atividades — Capítulo 3</h1>
+          <p>Escolha uma alternativa em cada questão. A resposta e a explicação aparecem logo depois que você responde.</p>
+          <article class="questao">
+<h3>Questão 1</h3>
+<p class="enunciado">Quais corpos emitem radiação térmica?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Apenas corpos muito quentes e brilhantes</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Todos os corpos com temperatura acima do zero absoluto</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Apenas corpos metálicos</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Apenas o Sol e as estrelas</span></button></div>
+<p class="explicacao" hidden>Todo corpo acima do zero absoluto emite radiação eletromagnética em razão de sua energia térmica.</p>
+</article><article class="questao">
+<h3>Questão 2</h3>
+<p class="enunciado">Um corpo negro ideal é aquele que:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Só emite luz preta</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Absorve toda a radiação eletromagnética que incide sobre ele</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Reflete toda a radiação</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Não emite radiação</span></button></div>
+<p class="explicacao" hidden>O corpo negro absorve toda a radiação incidente e também é um emissor ideal.</p>
+</article><article class="questao">
+<h3>Questão 3</h3>
+<p class="enunciado">Pela lei de Stefan-Boltzmann (P = σAT⁴), se a temperatura absoluta de um corpo negro dobrar, a potência emitida:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Dobra</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Quadruplica</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Aumenta 8 vezes</span></button><button type="button" class="opcao" data-ok="1"><b>D</b><span>Aumenta 16 vezes</span></button></div>
+<p class="explicacao" hidden>Como P ∝ T⁴, dobrar T multiplica P por 2⁴ = 16.</p>
+</article><article class="questao">
+<h3>Questão 4</h3>
+<p class="enunciado">Segundo a lei do deslocamento de Wien, quando a temperatura de um corpo aumenta, o comprimento de onda do pico de emissão:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Aumenta</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Diminui</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Permanece constante</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Se anula</span></button></div>
+<p class="explicacao" hidden>λmáx = b/T: quanto maior a temperatura, menor o comprimento de onda do máximo de emissão.</p>
+</article><article class="questao">
+<h3>Questão 5</h3>
+<p class="enunciado">A catástrofe do ultravioleta foi:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Um aumento real de radiação UV observado em laboratório</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>A previsão clássica de energia infinita emitida em altas frequências</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>A descoberta do efeito fotoelétrico</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Um erro experimental de Planck</span></button></div>
+<p class="explicacao" hidden>A lei de Rayleigh-Jeans previa energia crescendo sem limite com a frequência, o que era absurdo.</p>
+</article><article class="questao">
+<h3>Questão 6</h3>
+<p class="enunciado">Qual foi a ideia central proposta por Max Planck em 1900?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>A luz é apenas uma onda clássica</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>A energia dos osciladores só pode assumir valores discretos (E = n·h·f)</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>O corpo negro emite energia infinita</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>A temperatura não influencia a radiação</span></button></div>
+<p class="explicacao" hidden>Planck propôs a quantização da energia: múltiplos inteiros de hf.</p>
+</article><article class="questao">
+<h3>Questão 7</h3>
+<p class="enunciado">Usando h = 6,626 × 10⁻³⁴ J·s, qual é aproximadamente a energia correspondente a n = 1 para uma radiação de frequência 5 × 10¹⁴ Hz?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="1"><b>A</b><span>3,3 × 10⁻¹⁹ J</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>3,3 × 10⁻²⁰ J</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>1,3 × 10⁻⁴⁸ J</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>3,3 × 10⁻⁴⁸ J</span></button></div>
+<p class="explicacao" hidden>E = n·h·f = 1 · 6,626 × 10⁻³⁴ · 5 × 10¹⁴ ≈ 3,3 × 10⁻¹⁹ J.</p>
+</article><article class="questao">
+<h3>Questão 8</h3>
+<p class="enunciado">Que fenômeno Einstein explicou em 1905 usando uma ideia ligada à quantização?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>A refração da luz</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>O efeito fotoelétrico</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>A câmara escura</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>O arco-íris</span></button></div>
+<p class="explicacao" hidden>O efeito fotoelétrico: emissão de elétrons por certos materiais quando a luz incide sobre eles.</p>
+</article><article class="questao">
+<h3>Questão 9</h3>
+<p class="enunciado">O comportamento da luz que pode ser descrito tanto por modelos ondulatórios quanto corpusculares está ligado a:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="1"><b>A</b><span>Dualidade onda-partícula</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Princípio da reversibilidade</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Lei de Stefan-Boltzmann</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Equipartição da energia</span></button></div>
+<p class="explicacao" hidden>É a dualidade onda-partícula, um dos conceitos centrais da Física Quântica.</p>
+</article>
+          <div class="resultado" id="resultado" hidden></div>
+          <div class="rodape-aba">
+            <button type="button" class="btn-leitura" data-alvo="conteudo"><i class="fa-solid fa-arrow-left"></i> Rever conteúdo</button>
+            <button type="button" class="btn-leitura" id="refazer" hidden><i class="fa-solid fa-rotate-right"></i> Refazer</button>
+            <a class="btn-leitura" href="trilha.html">Ir para a Trilha <i class="fa-solid fa-signs-post"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="menu">
+      <a href="conteudos.html" class="menu-item ativo" style="--x: 20.05rem;" aria-current="page">
+        <span>CONTEÚDOS</span><i class="fa-solid fa-book"></i>
+      </a>
+      <a href="exercicios.html" class="menu-item" style="--x: 31.95rem;">
+        <span>EXERCÍCIOS</span><i class="fa-solid fa-list-check"></i>
+      </a>
+      <a href="trilha.html" class="menu-item" style="--x: 44.85rem;">
+        <span>TRILHA</span><i class="fa-solid fa-signs-post"></i>
+      </a>
+      <a href="index.html" class="menu-item" style="--x: 57.05rem;">
+        <span>HOME</span><i class="fa-solid fa-house"></i>
+      </a>
+      <a href="laboratorio.html" class="menu-item" style="--x: 69.15rem;">
+        <span>LABORATÓRIO</span><i class="fa-solid fa-flask"></i>
+      </a>
+      <a href="#" class="menu-item" style="--x: 82.25rem;">
+        <span>QUANTUM IA</span><i class="fa-solid fa-robot"></i>
+      </a>
+      <a href="perfil.html" class="menu-item" style="--x: 96.75rem;">
+        <span>PERFIL</span><i class="fa-solid fa-user"></i>
+      </a>
+      <span class="menu-indicador"></span>
+    </nav>
+
+  </main>
+
+  <script src="leitura.js"></script>
+</body>
+</html>

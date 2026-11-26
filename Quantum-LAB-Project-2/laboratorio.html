@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum LAB — Laboratório</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Base compartilhada + cabeçalho de Conteúdos + estilos desta página -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="conteudos.css">
+  <link rel="stylesheet" href="leitura.css">
+  <link rel="stylesheet" href="laboratorio.css">
+</head>
+<body class="pagina-leitura pagina-laboratorio">
+
+  <main class="stage">
+
+    <header class="topo">
+      <h1 class="topo-titulo">LABORATÓRIO</h1>
+      <p class="topo-sub">Explore, experimente e descubra</p>
+    </header>
+
+    <img class="mascote-caixa" src="./img/mascote-caixa.png" alt="Mascote Quantum LAB saindo de uma caixa">
+
+    <section class="lab-cards">
+
+      <a href="tabela-periodica.html" class="lab-card">
+        <span class="lab-icone"><i class="fa-solid fa-table-cells"></i></span>
+        <h2>Tabela Periódica</h2>
+        <p>Os 118 elementos químicos em uma tabela completa. Pesquise, filtre por categoria e clique em um elemento para ver os detalhes.</p>
+        <span class="lab-botao">ABRIR <i class="fa-solid fa-arrow-right"></i></span>
+      </a>
+
+      <div class="lab-card lab-card-dev" aria-disabled="true">
+        <span class="lab-icone"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+        <h2>Em desenvolvimento</h2>
+        <p>Novos experimentos virtuais estão sendo preparados. Volte em breve!</p>
+        <span class="lab-botao lab-botao-off"><i class="fa-solid fa-lock"></i> EM BREVE</span>
+      </div>
+
+    </section>
+
+    <nav class="menu">
+      <a href="conteudos.html" class="menu-item" style="--x: 20.05rem;">
+        <span>CONTEÚDOS</span><i class="fa-solid fa-book"></i>
+      </a>
+      <a href="exercicios.html" class="menu-item" style="--x: 31.95rem;">
+        <span>EXERCÍCIOS</span><i class="fa-solid fa-list-check"></i>
+      </a>
+      <a href="trilha.html" class="menu-item" style="--x: 44.85rem;">
+        <span>TRILHA</span><i class="fa-solid fa-signs-post"></i>
+      </a>
+      <a href="index.html" class="menu-item" style="--x: 57.05rem;">
+        <span>HOME</span><i class="fa-solid fa-house"></i>
+      </a>
+      <a href="laboratorio.html" class="menu-item ativo" style="--x: 69.15rem;" aria-current="page">
+        <span>LABORATÓRIO</span><i class="fa-solid fa-flask"></i>
+      </a>
+      <a href="#" class="menu-item" style="--x: 82.25rem;">
+        <span>QUANTUM IA</span><i class="fa-solid fa-robot"></i>
+      </a>
+      <a href="perfil.html" class="menu-item" style="--x: 96.75rem;">
+        <span>PERFIL</span><i class="fa-solid fa-user"></i>
+      </a>
+      <span class="menu-indicador"></span>
+    </nav>
+
+  </main>
+
+</body>
+</html>

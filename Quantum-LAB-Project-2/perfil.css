@@ -1,0 +1,428 @@
+
+.pagina-perfil {
+  --card-escuro: #3b1670;
+  --card-painel: #3f1a75;
+  --texto-suave: #a98ad8;
+}
+
+/* ---------- Cabeçalho do perfil ---------- */
+.perfil-topo {
+  position: absolute;
+  left: 7.35rem;
+  top: 2.7rem;
+  width: 114.2rem;
+  height: 15.7rem;
+  border-radius: 5rem;
+  background: linear-gradient(100deg, var(--roxo-claro) 0%, var(--roxo-escuro) 100%);
+}
+
+.perfil-topo > * {
+  position: absolute;
+}
+
+.avatar {
+  left: 1.9rem;
+  top: 2.15rem;
+  width: 11.1rem;
+  height: 11.1rem;
+}
+
+.perfil-nome {
+  left: 16.35rem;
+  top: 4.7rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 3.7rem;
+  line-height: 1;
+}
+
+.perfil-usuario {
+  left: 16.35rem;
+  top: 8.55rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 2.3rem;
+  line-height: 1;
+  color: #c3a2ff;
+}
+
+.btn-lapis {
+  left: 108.1rem;
+  top: 2rem;
+  width: 3.6rem;
+  height: 3.6rem;
+  border: 0;
+  background: transparent;
+  color: var(--branco);
+  font-size: 3.4rem;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.btn-lapis:hover {
+  transform: scale(1.1);
+}
+
+.btn-lapis:focus-visible,
+.painel-editar:focus-visible {
+  outline: 0.2rem solid var(--ciano);
+  outline-offset: 0.3rem;
+}
+
+/* ---------- Nível ---------- */
+.nivel-card {
+  position: absolute;
+  left: 7.35rem;
+  top: 20.25rem;
+  width: 114.2rem;
+  height: 4.55rem;
+  border-radius: 2.3rem;
+  background: linear-gradient(100deg, var(--roxo-claro) 0%, var(--roxo-escuro) 100%);
+}
+
+.nivel-card > * {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.nivel-numero {
+  left: 3.05rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 2.4rem;
+}
+
+.nivel-titulo {
+  left: 11.75rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #c9a8ff;
+}
+
+.nivel-barra {
+  left: 20.1rem;
+  width: 76.55rem;
+  height: 1.95rem;
+  border-radius: 1rem;
+  background: var(--branco);
+  overflow: hidden;
+}
+
+.nivel-barra-fill {
+  width: 83%;
+  height: 100%;
+  border-radius: 1rem;
+  background: var(--amarelo);
+}
+
+.nivel-frasco {
+  left: 97.9rem;
+  width: 2.3rem;
+  height: 2.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6rem;
+}
+
+.nivel-frasco b {
+  position: absolute;
+  bottom: 0.05rem;
+  font-family: var(--fonte-titulo);
+  font-size: 0.75rem;
+  color: var(--roxo-escuro);
+}
+
+.nivel-xp {
+  left: 101.7rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.75rem;
+  color: #c9a8ff;
+}
+
+/* ---------- Estatísticas ---------- */
+.stat {
+  position: absolute;
+  left: var(--x);
+  top: 26.65rem;
+  width: 26.8rem;
+  height: 4.5rem;
+  border-radius: 2.25rem;
+  background: var(--card-escuro);
+}
+
+.stat > * {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.stat-icone {
+  left: var(--l);
+  font-size: 3rem;
+}
+
+.stat-valor {
+  left: var(--l);
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 2.4rem;
+}
+
+.stat-rotulo {
+  left: var(--l);
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: var(--texto-suave);
+}
+
+.stat-play {
+  left: 22rem;
+  font-size: 2.1rem;
+}
+
+/* ---------- Conquistas ---------- */
+.conquistas {
+  position: absolute;
+  left: 7.1rem;
+  top: 34.25rem;
+  width: 56.15rem;
+  height: 18.95rem;
+  border-radius: 3.5rem;
+  background: linear-gradient(165deg, #3a1670 0%, #461c7c 100%);
+}
+
+.conquistas h2 {
+  position: absolute;
+  left: 3.35rem;
+  top: 1.45rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 2.7rem;
+  line-height: 1;
+}
+
+.medalha,
+.trofeu {
+  position: absolute;
+  left: var(--cx);
+  top: 11.35rem;
+  transform: translate(-50%, -50%);
+  line-height: 1;
+}
+
+.medalha { font-size: 8rem; }
+.trofeu  { font-size: 7rem; }
+
+/* ---------- Painéis da direita ---------- */
+.painel {
+  position: absolute;
+  border-radius: 3.65rem;
+  background: var(--card-painel);
+}
+
+.painel-grande {
+  left: 65.35rem;
+  top: 34.5rem;
+  width: 56.2rem;
+  height: 7.35rem;
+}
+
+.painel-a {
+  left: 65.35rem;
+  top: 45.2rem;
+  width: 27rem;
+  height: 7.3rem;
+}
+
+.painel-b {
+  left: 94.65rem;
+  top: 45.2rem;
+  width: 12.65rem;
+  height: 7.3rem;
+}
+
+.painel-editar {
+  left: 109.45rem;
+  top: 45.2rem;
+  width: 12.1rem;
+  height: 7.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 0.9rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 2.7rem;
+  line-height: 1;
+  transition: background 0.15s ease;
+}
+
+.painel-editar:hover {
+  background: #4b2088;
+}
+
+/* ---------- Menu: indicador sob "PERFIL" ---------- */
+.pagina-perfil .menu-indicador {
+  left: 93.5rem;
+}
+/* ---------- Edição do perfil ---------- */
+.avatar-foto {
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.avatar-foto[hidden],
+svg.avatar[hidden] { display: none; }
+
+.editar-perfil {
+  margin: auto;
+  width: 56rem;
+  padding: 3.2rem 3.6rem 3rem;
+  border: 0;
+  border-radius: 3.6rem;
+  background: #2d1153;
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  box-shadow: 0 1.5rem 5rem rgba(0, 0, 0, 0.6);
+}
+
+.editar-perfil::backdrop { background: rgba(10, 4, 20, 0.7); }
+
+.editar-perfil h2 {
+  margin-bottom: 2rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.ep-topo {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+  margin-bottom: 2rem;
+}
+
+.ep-preview {
+  flex: none;
+  width: 10rem;
+  height: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.4rem solid var(--branco);
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  font-size: 4.6rem;
+  color: var(--branco);
+}
+
+.ep-preview.com-foto i { display: none; }
+
+.ep-acoes { display: flex; flex-direction: column; gap: 0.8rem; align-items: flex-start; }
+
+.ep-btn {
+  height: 3.6rem;
+  padding: 0 1.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  border: 0;
+  border-radius: 1.8rem;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--branco);
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.ep-btn:hover { background: rgba(255, 255, 255, 0.25); }
+.ep-btn[hidden] { display: none; }
+
+.ep-btn:focus-visible,
+.ep-cor:focus-visible,
+.ep-campo input:focus-visible,
+.ep-arquivo input:focus-visible + .ep-btn {
+  outline: 0.2rem solid var(--ciano);
+  outline-offset: 0.2rem;
+}
+
+.ep-arquivo input {
+  position: absolute;
+  width: 0.1rem;
+  height: 0.1rem;
+  opacity: 0;
+}
+
+.ep-campo { display: block; margin-bottom: 1.4rem; }
+
+.ep-campo > span {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: var(--lilas);
+}
+
+.ep-campo input {
+  width: 100%;
+  height: 4.4rem;
+  padding: 0 1.8rem;
+  border: 0.2rem solid rgba(214, 188, 255, 0.5);
+  border-radius: 2.2rem;
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  font-size: 1.8rem;
+  outline: none;
+}
+
+.ep-cores { display: flex; gap: 1rem; margin-bottom: 0.6rem; }
+
+.ep-cor {
+  width: 3.6rem;
+  height: 3.6rem;
+  border: 0.3rem solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.ep-cor.ativa { border-color: var(--branco); box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.35); }
+
+.ep-erro {
+  min-height: 2.4rem;
+  margin: 0.8rem 0 0.4rem;
+  font-size: 1.5rem;
+  color: #ff8fa0;
+}
+
+.ep-botoes { display: flex; gap: 1.2rem; justify-content: flex-end; margin-top: 0.6rem; }
+
+.ep-salvar,
+.ep-cancelar {
+  height: 4.6rem;
+  padding: 0 3rem;
+  border: 0;
+  border-radius: 2.3rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.ep-salvar { background: var(--branco); color: var(--roxo); }
+.ep-cancelar { background: rgba(255, 255, 255, 0.14); color: var(--branco); }
+.ep-salvar:focus-visible,
+.ep-cancelar:focus-visible { outline: 0.2rem solid var(--ciano); outline-offset: 0.2rem; }

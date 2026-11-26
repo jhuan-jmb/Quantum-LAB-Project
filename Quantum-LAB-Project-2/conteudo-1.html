@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum LAB — Capítulo 1: Ondulatória</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Base compartilhada + Conteúdos + estilos de leitura -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="conteudos.css">
+  <link rel="stylesheet" href="leitura.css">
+</head>
+<body class="pagina-conteudos pagina-leitura">
+
+  <main class="stage">
+
+    <!-- Cabeçalho -->
+    <header class="topo">
+      <h1 class="topo-titulo">CAPÍTULO 1</h1>
+      <p class="topo-sub">Ondulatória: compreendendo as ondas</p>
+      <a href="conteudos.html" class="btn-voltar"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+    </header>
+
+    <img class="mascote-caixa" src="./img/mascote-caixa.png" alt="Mascote Quantum LAB saindo de uma caixa">
+
+    <!-- Leitura + atividades -->
+    <section class="leitura" id="leitura">
+      <div class="abas" role="tablist">
+        <button type="button" class="aba ativa" role="tab" data-alvo="conteudo" aria-selected="true"><i class="fa-solid fa-book-open"></i> Conteúdo</button>
+        <button type="button" class="aba" role="tab" data-alvo="atividades" aria-selected="false"><i class="fa-solid fa-puzzle-piece"></i> Atividades</button>
+        <span class="placar" id="placar" hidden>Acertos: <b id="acertos">0</b> / 10</span>
+      </div>
+
+      <div class="leitura-corpo" id="corpo">
+        <div class="painel-aba" id="conteudo">
+          <h1 class="cap-titulo">Capítulo 1 — Ondulatória: compreendendo as ondas</h1>
+          <h2>1. O que são ondas?</h2><p>As ondas estão presentes em diversos fenômenos do nosso cotidiano. Quando jogamos uma pedra em um lago, por exemplo, observamos ondulações que se espalham pela superfície da água. Quando falamos, produzimos vibrações que se propagam pelo ar até alcançarem os ouvidos de outra pessoa. Até mesmo a luz que permite enxergarmos os objetos é um fenômeno ondulatório.</p><p>Na Física, uma onda pode ser definida como uma <strong>perturbação que se propaga por um meio, transportando energia sem realizar o transporte global de matéria</strong>.</p><p>Isso significa que, durante a propagação de uma onda, a energia é transmitida de uma região para outra, mas o meio material não acompanha a onda em seu deslocamento. No caso das ondas na água, por exemplo, as partículas do líquido oscilam em torno de suas posições de equilíbrio, enquanto a perturbação se espalha pela superfície.</p><p>É importante destacar que essa definição se aplica às ondas em geral, mas existem diferenças entre os tipos de ondas e os meios pelos quais elas se propagam.</p><h2>2. Classificação das ondas</h2><p>As ondas podem ser classificadas de diferentes maneiras, de acordo com sua natureza, sua direção de vibração e as dimensões em que se propagam.</p><h3>2.1. Ondas mecânicas</h3><p>As ondas mecânicas são aquelas que precisam de um meio material para se propagar. Isso acontece porque sua propagação depende da interação entre as partículas desse meio.</p><p>O som é um exemplo de onda mecânica: ele se propaga pelo ar por meio de sucessivas compressões e rarefações. Também pode se propagar pela água e por materiais sólidos.</p><p>Outro exemplo são as ondas que se formam em uma corda quando uma de suas extremidades é movimentada.</p><p>Como dependem de um meio material, as ondas mecânicas não conseguem se propagar no vácuo. No espaço vazio, por exemplo, o som não pode viajar como acontece na atmosfera terrestre.</p><h3>2.2. Ondas eletromagnéticas</h3><p>As ondas eletromagnéticas são perturbações associadas à propagação de campos elétricos e magnéticos variáveis. Diferentemente das ondas mecânicas, elas não precisam de um meio material para se propagar.</p><p>A luz visível, as ondas de rádio, as micro-ondas, a radiação infravermelha, a radiação ultravioleta, os raios X e os raios gama são exemplos de ondas eletromagnéticas.</p><p>Essas ondas conseguem se propagar no vácuo. É por isso que a luz emitida pelo Sol atravessa o espaço e chega até a Terra.</p><p>No vácuo, todas as ondas eletromagnéticas se propagam com a mesma velocidade, aproximadamente 300.000 quilômetros por segundo.</p><h2>3. Classificação de acordo com a direção de vibração</h2><p>Outra maneira de classificar as ondas é observar a relação entre a direção em que a perturbação se propaga e a direção em que as partículas do meio vibram.</p><h3>3.1. Ondas transversais</h3><p>As ondas transversais são aquelas em que a direção de vibração é perpendicular à direção de propagação.</p><p>Imagine uma corda presa em uma extremidade. Quando movimentamos a outra extremidade para cima e para baixo, uma perturbação percorre a corda horizontalmente, enquanto os pontos dela oscilam verticalmente.</p><p>Nesse caso, a direção de vibração é perpendicular à direção de propagação.</p><p>As ondas eletromagnéticas, como a luz, também são transversais.</p><h3>3.2. Ondas longitudinais</h3><p>As ondas longitudinais são aquelas em que a direção de vibração é paralela à direção de propagação.</p><p>Um exemplo é o som se propagando pelo ar. Nesse caso, as partículas do ar vibram para frente e para trás na mesma direção em que a onda avança.</p><p>Essa vibração produz regiões de compressão, nas quais as partículas ficam mais próximas umas das outras, e regiões de rarefação, nas quais ficam mais afastadas.</p><h3>3.3. Ondas mistas</h3><p>As ondas mistas apresentam características transversais e longitudinais ao mesmo tempo.</p><p>Um exemplo são as ondas na superfície da água. De maneira simplificada, as partículas da água podem realizar movimentos que combinam deslocamentos verticais e horizontais, formando trajetórias aproximadamente circulares ou elípticas, dependendo das condições.</p><h2>4. Classificação de acordo com as dimensões de propagação</h2><p>As ondas também podem ser classificadas de acordo com a quantidade de dimensões espaciais em que se propagam.</p><ul><li><strong>Unidimensionais:</strong> propagam-se em uma única direção espacial. Um exemplo é a onda que percorre uma corda esticada.</li><li><strong>Bidimensionais:</strong> propagam-se em duas dimensões, sobre uma superfície. Um exemplo são as ondas que se espalham pela superfície de um lago.</li><li><strong>Tridimensionais:</strong> propagam-se em três dimensões, ocupando o espaço ao redor da fonte. O som no ar é um exemplo, pois pode se espalhar em diferentes direções.</li></ul><h2>5. Elementos de uma onda</h2><p>Para compreender melhor o comportamento das ondas, é necessário conhecer algumas grandezas e elementos que permitem descrevê-las.</p><figure class="figura">
+<svg viewBox="0 0 680 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Onda transversal com crista, vale, amplitude e comprimento de onda">
+  <line x1="20" y1="100" x2="660" y2="100" stroke="#d6bcff" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M40 100.0 L45 93.7 L50 87.5 L55 81.5 L60 75.6 L65 70.0 L70 64.7 L75 59.9 L80 55.4 L85 51.5 L90 48.0 L95 45.2 L100 42.9 L105 41.3 L110 40.3 L115 40.0 L120 40.3 L125 41.3 L130 42.9 L135 45.2 L140 48.0 L145 51.5 L150 55.4 L155 59.9 L160 64.7 L165 70.0 L170 75.6 L175 81.5 L180 87.5 L185 93.7 L190 100.0 L195 106.3 L200 112.5 L205 118.5 L210 124.4 L215 130.0 L220 135.3 L225 140.1 L230 144.6 L235 148.5 L240 152.0 L245 154.8 L250 157.1 L255 158.7 L260 159.7 L265 160.0 L270 159.7 L275 158.7 L280 157.1 L285 154.8 L290 152.0 L295 148.5 L300 144.6 L305 140.1 L310 135.3 L315 130.0 L320 124.4 L325 118.5 L330 112.5 L335 106.3 L340 100.0 L345 93.7 L350 87.5 L355 81.5 L360 75.6 L365 70.0 L370 64.7 L375 59.9 L380 55.4 L385 51.5 L390 48.0 L395 45.2 L400 42.9 L405 41.3 L410 40.3 L415 40.0 L420 40.3 L425 41.3 L430 42.9 L435 45.2 L440 48.0 L445 51.5 L450 55.4 L455 59.9 L460 64.7 L465 70.0 L470 75.6 L475 81.5 L480 87.5 L485 93.7 L490 100.0 L495 106.3 L500 112.5 L505 118.5 L510 124.4 L515 130.0 L520 135.3 L525 140.1 L530 144.6 L535 148.5 L540 152.0 L545 154.8 L550 157.1 L555 158.7 L560 159.7 L565 160.0 L570 159.7 L575 158.7 L580 157.1 L585 154.8 L590 152.0 L595 148.5 L600 144.6 L605 140.1 L610 135.3 L615 130.0 L620 124.4 L625 118.5 L630 112.5 L635 106.3 L640 100.0" fill="none" stroke="#1fd3ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="115" y1="40" x2="115" y2="100" stroke="#f9cf17" stroke-width="3"/>
+  <text x="127" y="76" fill="#f9cf17" font-size="22" font-family="Fredoka, sans-serif">A</text>
+  <circle cx="115" cy="40" r="7" fill="#fff"/><circle cx="415" cy="40" r="7" fill="#fff"/><circle cx="265" cy="160" r="7" fill="#fff"/>
+  <text x="115" y="24" fill="#fff" font-size="22" text-anchor="middle" font-family="Fredoka, sans-serif">Crista</text>
+  <text x="265" y="190" fill="#fff" font-size="22" text-anchor="middle" font-family="Fredoka, sans-serif">Vale</text>
+  <text x="656" y="90" fill="#d6bcff" font-size="16" text-anchor="end" font-family="Fredoka, sans-serif">posição de equilíbrio</text>
+  <line x1="115" y1="48" x2="115" y2="218" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".6"/>
+  <line x1="415" y1="48" x2="415" y2="218" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".6"/>
+  <line x1="119" y1="214" x2="411" y2="214" stroke="#f9cf17" stroke-width="3"/>
+  <path d="M119 214 l10 -6 v12z M411 214 l-10 -6 v12z" fill="#f9cf17"/>
+  <text x="265" y="236" fill="#f9cf17" font-size="22" text-anchor="middle" font-family="Fredoka, sans-serif">λ (comprimento de onda)</text>
+</svg>
+<figcaption>Elementos de uma onda transversal. A = amplitude.</figcaption>
+</figure><h3>5.1. Crista</h3><p>A crista é o ponto mais alto de uma onda transversal em relação à posição de equilíbrio.</p><p>Quando observamos uma onda em uma corda, por exemplo, as regiões que ficam mais elevadas do que a posição de repouso são chamadas de cristas.</p><h3>5.2. Vale</h3><p>O vale é o ponto mais baixo de uma onda transversal em relação à posição de equilíbrio.</p><p>Assim, enquanto a crista representa a elevação máxima, o vale representa a depressão máxima.</p><h3>5.3. Comprimento de onda</h3><p>O comprimento de onda, representado pela letra grega <em>λ</em> (lambda), corresponde à distância entre dois pontos consecutivos que estão na mesma fase de vibração.</p><p>Isso significa que podemos medir o comprimento de onda entre duas cristas consecutivas ou entre dois vales consecutivos.</p><p>O comprimento de onda indica o tamanho espacial de um ciclo completo da onda e é medido em unidades de comprimento, como metros (m).</p><h3>5.4. Amplitude</h3><p>A amplitude corresponde ao deslocamento máximo de um ponto do meio em relação à sua posição de equilíbrio.</p><p>Em uma onda transversal, pode ser medida pela distância entre a posição de equilíbrio e uma crista ou um vale.</p><p>A amplitude está relacionada à energia transportada pela onda. Em muitas situações, quanto maior a amplitude, maior a energia transportada. Entretanto, a relação exata depende do tipo de onda e do fenômeno considerado.</p><h3>5.5. Posição de equilíbrio</h3><p>A posição de equilíbrio é a posição que um ponto do meio ocuparia caso não estivesse sendo perturbado pela passagem da onda.</p><p>Em uma corda, por exemplo, corresponde à posição que ela apresenta quando está parada e sem oscilações.</p><p>A partir dessa posição, podemos identificar os deslocamentos positivos e negativos.</p><h3>5.6. Deslocamentos positivos e negativos</h3><p>Em uma representação gráfica de uma onda transversal, os deslocamentos podem ser considerados positivos ou negativos em relação à posição de equilíbrio.</p><ul><li><strong>Deslocamento positivo:</strong> ocorre quando o ponto está acima da posição de equilíbrio.</li><li><strong>Deslocamento negativo:</strong> ocorre quando o ponto está abaixo da posição de equilíbrio.</li></ul><p>Essa classificação depende da orientação adotada no gráfico. O importante é compreender que os sinais indicam o sentido do deslocamento em relação à posição de equilíbrio.</p><h2>6. Intensidade e timbre</h2><p>Além das grandezas geométricas, existem características importantes para compreender fenômenos como o som.</p><h3>6.1. Intensidade</h3><p>A intensidade está relacionada à quantidade de energia que atravessa uma determinada área em certo intervalo de tempo.</p><p>No caso do som, ela está associada à percepção de sons mais fortes ou mais fracos, embora a percepção humana também dependa de fatores como a frequência e a sensibilidade do ouvido.</p><p>Em termos físicos, a intensidade pode ser expressa por:</p><div class="formula">I = <span class="frac"><span>P</span><span>A</span></span></div><p>Nessa expressão:</p><ul><li><em>I</em> é a intensidade;</li><li><em>P</em> é a potência transportada;</li><li><em>A</em> é a área atravessada pela energia.</li></ul><p>No Sistema Internacional, a intensidade é medida em watts por metro quadrado (W/m²).</p><h3>6.2. Timbre</h3><p>O timbre é a característica que permite distinguir sons produzidos por fontes diferentes, mesmo quando apresentam a mesma frequência fundamental e intensidade semelhante.</p><p>Por exemplo, quando um piano e um violão tocam a mesma nota musical, conseguimos perceber que os sons são diferentes.</p><p>Isso acontece porque cada instrumento produz uma combinação própria de frequências, incluindo a frequência fundamental e seus harmônicos, além de apresentar características específicas durante o início e o desenvolvimento do som.</p><p>Portanto, o timbre está relacionado à forma de onda e à composição de frequências do som.</p><h2>7. Período e frequência</h2><p>Duas grandezas fundamentais para estudar ondas são o período e a frequência.</p><h3>7.1. Período</h3><p>O período, representado pela letra <em>T</em>, é o intervalo de tempo necessário para que uma oscilação completa seja realizada.</p><p>Por exemplo, se uma partícula de uma corda leva dois segundos para completar um ciclo de movimento e retornar à mesma condição de vibração, seu período é de dois segundos.</p><p>A unidade de medida do período é o segundo (s).</p><h3>7.2. Frequência</h3><p>A frequência, representada pela letra <em>f</em>, indica a quantidade de oscilações completas realizadas em determinado intervalo de tempo.</p><p>Sua unidade de medida é o hertz (Hz), sendo que:</p><div class="formula">1 Hz = <span class="frac"><span>1</span><span>s</span></span></div><p>Uma onda com frequência de 5 Hz realiza cinco oscilações completas a cada segundo.</p><p>O período e a frequência são grandezas inversamente proporcionais:</p><div class="formula">f = <span class="frac"><span>1</span><span>T</span></span></div><p>ou:</p><div class="formula">T = <span class="frac"><span>1</span><span>f</span></span></div><p>Isso significa que, quanto maior a frequência, menor será o período, e vice-versa.</p><h3>7.3. Exemplos de cálculo</h3><div class="exemplo"><h4>Exemplo 1 — Determinando a frequência</h4><p>Uma fonte realiza 20 oscilações completas em 4 segundos. Qual é sua frequência?</p><p>Utilizamos:</p><div class="formula">f = <span class="frac"><span>n</span><span>Δt</span></span></div><p>Substituindo os valores:</p><div class="formula">f = <span class="frac"><span>20</span><span>4</span></span> = 5 Hz</div><p>Portanto, a frequência é de 5 Hz.</p></div><div class="exemplo"><h4>Exemplo 2 — Determinando o período</h4><p>Uma onda apresenta frequência de 10 Hz. Qual é seu período?</p><div class="formula">T = <span class="frac"><span>1</span><span>f</span></span></div><div class="formula">T = <span class="frac"><span>1</span><span>10</span></span> = 0,1 s</div><p>Portanto, cada oscilação completa dura 0,1 segundo.</p></div><div class="exemplo"><h4>Exemplo 3 — Determinando o período a partir do tempo</h4><p>Uma fonte realiza 8 oscilações completas em 16 segundos. Qual é o período?</p><div class="formula">T = <span class="frac"><span>Δt</span><span>N</span></span></div><div class="formula">T = <span class="frac"><span>16</span><span>8</span></span> = 2 s</div><p>Portanto, cada oscilação completa dura 2 segundos.</p></div><div class="exemplo"><h4>Exemplo 4 — Contagem de ciclos</h4><p>Imagine que quatro cristas consecutivas passem por um mesmo ponto. O intervalo entre a primeira e a quarta crista corresponde a três períodos, pois existem três intervalos entre elas.</p><p>Se esse intervalo for de 6 segundos:</p><div class="formula">T = <span class="frac"><span>6</span><span>3</span></span> = 2 s</div><p>É importante observar que contar quatro cristas não significa necessariamente contar quatro períodos. Para determinar o número de ciclos, precisamos observar quantos intervalos completos existem entre pontos equivalentes da onda.</p></div><h2>8. Velocidade de propagação de uma onda</h2><p>A velocidade de propagação indica a rapidez com que a perturbação se desloca pelo espaço.</p><p>Ela depende das propriedades do meio de propagação, no caso das ondas mecânicas, e das características do fenômeno ondulatório.</p><p>A relação fundamental entre velocidade, comprimento de onda e frequência é:</p><div class="formula">v = λ · f</div><p>Nessa expressão:</p><ul><li><em>v</em> representa a velocidade de propagação, medida em metros por segundo (m/s);</li><li><em>λ</em> (lambda) representa o comprimento de onda, medido em metros (m);</li><li><em>f</em> representa a frequência, medida em hertz (Hz).</li></ul><p>Como a frequência é o inverso do período, também podemos escrever:</p><div class="formula">v = <span class="frac"><span>λ</span><span>T</span></span></div><p>Essas fórmulas mostram que a velocidade de uma onda corresponde ao produto entre seu comprimento de onda e sua frequência.</p><div class="exemplo"><h4>Exemplo de aplicação</h4><p>Uma onda apresenta comprimento de onda de 2 metros e frequência de 5 Hz. Qual é sua velocidade de propagação?</p><div class="formula">v = λ · f</div><div class="formula">v = 2 · 5 = 10 m/s</div><p>Portanto, a onda se propaga com velocidade de 10 metros por segundo.</p></div><h2>9. O que acontece quando uma onda muda de meio?</h2><p>Quando uma onda passa de um meio de propagação para outro, algumas de suas características podem sofrer alterações.</p><p>No caso de uma onda que atravessa a fronteira entre dois meios, sua frequência permanece determinada pela fonte que a produziu. Entretanto, sua velocidade de propagação pode mudar, dependendo das propriedades do novo meio.</p><p>Como:</p><div class="formula">v = λ · f</div><p>Se a frequência permanece constante e a velocidade muda, o comprimento de onda também precisa mudar.</p><p>Esse fenômeno está relacionado à refração, que será estudada com mais detalhes no capítulo seguinte, especialmente no caso da luz.</p>
+          <div class="rodape-aba"><button type="button" class="btn-leitura" data-alvo="atividades">Fazer as atividades <i class="fa-solid fa-arrow-right"></i></button></div>
+        </div>
+
+        <div class="painel-aba" id="atividades" hidden data-total="10">
+          <h1 class="cap-titulo">Atividades — Capítulo 1</h1>
+          <p>Escolha uma alternativa em cada questão. A resposta e a explicação aparecem logo depois que você responde.</p>
+          <article class="questao">
+<h3>Questão 1</h3>
+<p class="enunciado">Na Física, uma onda pode ser definida como:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Um transporte de matéria de um ponto a outro do meio</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Uma perturbação que se propaga por um meio, transportando energia sem transporte global de matéria</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Um movimento que só ocorre na água</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Uma vibração que não transporta energia</span></button></div>
+<p class="explicacao" hidden>A onda transporta energia, mas o meio material não acompanha a onda em seu deslocamento.</p>
+</article><article class="questao">
+<h3>Questão 2</h3>
+<p class="enunciado">Por que o som não se propaga no vácuo?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Porque é uma onda eletromagnética</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Porque é uma onda mecânica e precisa de um meio material</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Porque é muito lento</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Porque é uma onda transversal</span></button></div>
+<p class="explicacao" hidden>Ondas mecânicas dependem da interação entre as partículas de um meio. No espaço vazio, o som não pode viajar.</p>
+</article><article class="questao">
+<h3>Questão 3</h3>
+<p class="enunciado">Em uma corda, a perturbação percorre a corda horizontalmente enquanto os pontos oscilam verticalmente. Essa onda é:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Longitudinal</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Transversal</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Tridimensional</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Mista</span></button></div>
+<p class="explicacao" hidden>A direção de vibração é perpendicular à direção de propagação: onda transversal.</p>
+</article><article class="questao">
+<h3>Questão 4</h3>
+<p class="enunciado">A distância entre duas cristas consecutivas de uma onda corresponde a:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Amplitude</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Período</span></button><button type="button" class="opcao" data-ok="1"><b>C</b><span>Comprimento de onda</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Frequência</span></button></div>
+<p class="explicacao" hidden>O comprimento de onda é a distância entre dois pontos consecutivos na mesma fase de vibração, como duas cristas.</p>
+</article><article class="questao">
+<h3>Questão 5</h3>
+<p class="enunciado">Uma fonte realiza 30 oscilações completas em 6 segundos. Qual é a frequência?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>0,2 Hz</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>5 Hz</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>24 Hz</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>180 Hz</span></button></div>
+<p class="explicacao" hidden>f = n/Δt = 30/6 = 5 Hz.</p>
+</article><article class="questao">
+<h3>Questão 6</h3>
+<p class="enunciado">Uma onda tem frequência de 4 Hz. Qual é o seu período?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="1"><b>A</b><span>0,25 s</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>4 s</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>2 s</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>0,4 s</span></button></div>
+<p class="explicacao" hidden>T = 1/f = 1/4 = 0,25 s.</p>
+</article><article class="questao">
+<h3>Questão 7</h3>
+<p class="enunciado">Uma onda tem comprimento de onda de 3 m e frequência de 4 Hz. Qual é sua velocidade de propagação?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>0,75 m/s</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>7 m/s</span></button><button type="button" class="opcao" data-ok="1"><b>C</b><span>12 m/s</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>1,33 m/s</span></button></div>
+<p class="explicacao" hidden>v = λ · f = 3 · 4 = 12 m/s.</p>
+</article><article class="questao">
+<h3>Questão 8</h3>
+<p class="enunciado">Cinco cristas consecutivas passam por um ponto em 8 segundos. Qual é o período da onda?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>1,6 s</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>2 s</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>8 s</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>2,67 s</span></button></div>
+<p class="explicacao" hidden>Entre cinco cristas existem quatro intervalos, ou seja, quatro períodos: T = 8/4 = 2 s.</p>
+</article><article class="questao">
+<h3>Questão 9</h3>
+<p class="enunciado">Quando uma onda passa de um meio para outro, qual grandeza permanece determinada pela fonte?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>A velocidade</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>O comprimento de onda</span></button><button type="button" class="opcao" data-ok="1"><b>C</b><span>A frequência</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>A amplitude em todos os casos</span></button></div>
+<p class="explicacao" hidden>A frequência é determinada pela fonte. Como a velocidade pode mudar, o comprimento de onda precisa mudar.</p>
+</article><article class="questao">
+<h3>Questão 10</h3>
+<p class="enunciado">Uma onda transporta potência de 200 W através de uma área de 4 m². Qual é a intensidade?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>800 W/m²</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>50 W/m²</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>204 W/m²</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>0,02 W/m²</span></button></div>
+<p class="explicacao" hidden>I = P/A = 200/4 = 50 W/m².</p>
+</article>
+          <div class="resultado" id="resultado" hidden></div>
+          <div class="rodape-aba">
+            <button type="button" class="btn-leitura" data-alvo="conteudo"><i class="fa-solid fa-arrow-left"></i> Rever conteúdo</button>
+            <button type="button" class="btn-leitura" id="refazer" hidden><i class="fa-solid fa-rotate-right"></i> Refazer</button>
+            <a class="btn-leitura" href="conteudo-2.html">Próximo capítulo <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="menu">
+      <a href="conteudos.html" class="menu-item ativo" style="--x: 20.05rem;" aria-current="page">
+        <span>CONTEÚDOS</span><i class="fa-solid fa-book"></i>
+      </a>
+      <a href="exercicios.html" class="menu-item" style="--x: 31.95rem;">
+        <span>EXERCÍCIOS</span><i class="fa-solid fa-list-check"></i>
+      </a>
+      <a href="trilha.html" class="menu-item" style="--x: 44.85rem;">
+        <span>TRILHA</span><i class="fa-solid fa-signs-post"></i>
+      </a>
+      <a href="index.html" class="menu-item" style="--x: 57.05rem;">
+        <span>HOME</span><i class="fa-solid fa-house"></i>
+      </a>
+      <a href="laboratorio.html" class="menu-item" style="--x: 69.15rem;">
+        <span>LABORATÓRIO</span><i class="fa-solid fa-flask"></i>
+      </a>
+      <a href="#" class="menu-item" style="--x: 82.25rem;">
+        <span>QUANTUM IA</span><i class="fa-solid fa-robot"></i>
+      </a>
+      <a href="perfil.html" class="menu-item" style="--x: 96.75rem;">
+        <span>PERFIL</span><i class="fa-solid fa-user"></i>
+      </a>
+      <span class="menu-indicador"></span>
+    </nav>
+
+  </main>
+
+  <script src="leitura.js"></script>
+</body>
+</html>

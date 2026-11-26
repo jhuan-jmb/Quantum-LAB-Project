@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum LAB — Capítulo 2: Óptica</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Base compartilhada + Conteúdos + estilos de leitura -->
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="conteudos.css">
+  <link rel="stylesheet" href="leitura.css">
+</head>
+<body class="pagina-conteudos pagina-leitura">
+
+  <main class="stage">
+
+    <!-- Cabeçalho -->
+    <header class="topo">
+      <h1 class="topo-titulo">CAPÍTULO 2</h1>
+      <p class="topo-sub">Óptica: a natureza e o comportamento da luz</p>
+      <a href="conteudos.html" class="btn-voltar"><i class="fa-solid fa-arrow-left"></i> Voltar</a>
+    </header>
+
+    <img class="mascote-caixa" src="./img/mascote-caixa.png" alt="Mascote Quantum LAB saindo de uma caixa">
+
+    <!-- Leitura + atividades -->
+    <section class="leitura" id="leitura">
+      <div class="abas" role="tablist">
+        <button type="button" class="aba ativa" role="tab" data-alvo="conteudo" aria-selected="true"><i class="fa-solid fa-book-open"></i> Conteúdo</button>
+        <button type="button" class="aba" role="tab" data-alvo="atividades" aria-selected="false"><i class="fa-solid fa-puzzle-piece"></i> Atividades</button>
+        <span class="placar" id="placar" hidden>Acertos: <b id="acertos">0</b> / 10</span>
+      </div>
+
+      <div class="leitura-corpo" id="corpo">
+        <div class="painel-aba" id="conteudo">
+          <h1 class="cap-titulo">Capítulo 2 — Óptica: a natureza e o comportamento da luz</h1>
+          <h2>1. O que é Óptica?</h2><p>A Óptica é a área da Física que estuda a luz, sua propagação e sua interação com a matéria.</p><p>Por meio dela, conseguimos compreender diversos fenômenos presentes em nosso cotidiano, como a formação de imagens em espelhos, o funcionamento das lentes, a visão humana, a formação de sombras e a separação das cores em um arco-íris.</p><p>A luz é uma forma de radiação eletromagnética. Isso significa que ela não precisa de um meio material para se propagar e consegue atravessar o vácuo.</p><p>Entretanto, para estudar muitos fenômenos ópticos, especialmente aqueles relacionados à formação de imagens, podemos utilizar um modelo simplificado chamado <strong>Óptica Geométrica</strong>.</p><h2>2. Raios e feixes de luz</h2><p>Na Óptica Geométrica, a propagação da luz é representada por meio de linhas imaginárias chamadas <strong>raios de luz</strong>.</p><p>Um raio de luz indica a direção e o sentido em que a energia luminosa se propaga. Ele é uma representação idealizada, utilizada para facilitar o estudo dos fenômenos ópticos.</p><p>Um conjunto de raios de luz recebe o nome de <strong>feixe luminoso</strong>.</p><p>Os feixes podem ser classificados de acordo com o comportamento de seus raios:</p><ul><li><strong>Feixe paralelo:</strong> formado por raios que se propagam paralelamente entre si.</li><li><strong>Feixe convergente:</strong> formado por raios que se aproximam e tendem a se encontrar em um ponto.</li><li><strong>Feixe divergente:</strong> formado por raios que se afastam uns dos outros durante a propagação.</li></ul><p>Essas representações são importantes para compreender o funcionamento de espelhos, lentes e instrumentos ópticos.</p><h2>3. Meios ópticos</h2><p>Os meios ópticos são classificados de acordo com a maneira como permitem a passagem da luz.</p><h3>3.1. Meios transparentes</h3><p>Os meios transparentes permitem a passagem da luz de maneira regular, possibilitando a formação de imagens relativamente nítidas dos objetos observados através deles.</p><p>O vidro comum e a água limpa são exemplos de materiais transparentes.</p><h3>3.2. Meios translúcidos</h3><p>Os meios translúcidos permitem a passagem de parte da luz, mas provocam seu espalhamento, dificultando a formação de imagens nítidas.</p><p>Um exemplo é o vidro fosco, que permite a entrada de claridade, mas não possibilita enxergar claramente os objetos que estão do outro lado.</p><h3>3.3. Meios opacos</h3><p>Os meios opacos não permitem a transmissão da luz através deles em condições comuns.</p><p>Uma parede, um pedaço de madeira e uma placa de metal são exemplos de materiais opacos.</p><h2>4. Fontes de luz</h2><p>Os objetos podem ser classificados de acordo com a maneira como produzem ou recebem luz.</p><h3>4.1. Fontes primárias</h3><p>As fontes primárias são aquelas que emitem luz própria.</p><p>O Sol, as estrelas, uma chama e uma lâmpada acesa são exemplos de fontes primárias.</p><p>Esses objetos produzem ou emitem radiação luminosa, permitindo que a luz chegue até nossos olhos ou ilumine outros objetos.</p><h3>4.2. Fontes secundárias</h3><p>As fontes secundárias não produzem luz própria. Elas são capazes de ser vistas porque refletem a luz recebida de outras fontes.</p><p>A Lua é um exemplo: ela não emite luz visível própria como o Sol, mas reflete parte da luz solar que incide sobre sua superfície.</p><p>Uma mesa, uma parede e um livro também podem ser vistos porque refletem a luz que recebem.</p><h2>5. Princípios da Óptica Geométrica</h2><p>A Óptica Geométrica utiliza três princípios fundamentais para descrever o comportamento da luz em determinadas situações.</p><h3>5.1. Princípio da propagação retilínea</h3><p>O princípio da propagação retilínea estabelece que a luz se propaga em linha reta quando atravessa um meio homogêneo e transparente.</p><p>Esse princípio ajuda a explicar a formação de sombras e o funcionamento de dispositivos como a câmara escura.</p><p>É importante lembrar que essa é uma aproximação válida em determinadas condições. A luz também pode apresentar fenômenos como difração, nos quais seu comportamento não é descrito simplesmente por raios retilíneos.</p><h3>5.2. Princípio da independência dos raios luminosos</h3><p>O princípio da independência dos raios luminosos estabelece que, quando dois ou mais raios de luz se cruzam, eles continuam suas trajetórias independentemente uns dos outros, sem que o cruzamento altere suas propagações.</p><p>Por exemplo, quando dois feixes de lanternas se cruzam em um ambiente escuro, cada um continua se propagando normalmente.</p><h3>5.3. Princípio da reversibilidade dos raios luminosos</h3><p>O princípio da reversibilidade estabelece que o caminho percorrido pela luz entre dois pontos pode ser realizado nos dois sentidos.</p><p>Isso significa que, se um raio luminoso consegue partir de um ponto A e chegar a um ponto B por determinado caminho, ele também poderá percorrer o caminho inverso, de B para A, nas mesmas condições ópticas.</p><p>Esse princípio é importante para compreender a formação de imagens em espelhos e sistemas de lentes.</p><h2>6. Câmara escura de orifício</h2><p>A câmara escura de orifício é um dispositivo simples que permite observar a formação de imagens utilizando a propagação retilínea da luz.</p><p>Ela consiste em uma caixa fechada, com um pequeno orifício em uma das extremidades e uma superfície que funciona como tela na extremidade oposta.</p><p>Quando a luz proveniente de um objeto passa pelo pequeno orifício, os raios luminosos se cruzam e formam uma imagem invertida na superfície interna da caixa.</p><p>Isso acontece porque a luz se propaga aproximadamente em linha reta. Os raios provenientes da parte superior do objeto atingem a região inferior da tela, enquanto os raios provenientes da parte inferior atingem a região superior.</p><p>Assim, a imagem formada aparece invertida em relação ao objeto.</p><p>A câmara escura demonstra de maneira prática como a luz se propaga e como uma imagem pode ser formada sem a utilização de lentes.</p><h2>7. O espectro eletromagnético</h2><p>A luz visível é apenas uma pequena parte de um conjunto muito maior de radiações conhecido como espectro eletromagnético.</p><p>Todas as ondas eletromagnéticas apresentam características fundamentais em comum, mas podem possuir diferentes frequências e comprimentos de onda.</p><p>O espectro eletromagnético é organizado, de maneira geral, da seguinte forma:</p><ol><li>Ondas de rádio;</li><li>Micro-ondas;</li><li>Radiação infravermelha;</li><li>Luz visível;</li><li>Radiação ultravioleta;</li><li>Raios X;</li><li>Raios gama.</li></ol><p>As ondas de rádio possuem frequências relativamente baixas e comprimentos de onda grandes. Já os raios gama apresentam frequências muito elevadas e comprimentos de onda extremamente pequenos.</p><p>A luz visível corresponde à faixa do espectro eletromagnético que pode ser detectada pelos olhos humanos.</p><h2>8. As cores da luz</h2><p>A luz branca, como a luz solar, é formada por uma combinação de diferentes frequências da faixa visível do espectro eletromagnético.</p><p>Quando essa luz atravessa um prisma, por exemplo, pode ocorrer a dispersão da luz, separando-a em diferentes cores.</p><p>Isso acontece porque cada componente da luz pode sofrer uma alteração diferente de direção ao atravessar o material, dependendo de seu comprimento de onda.</p><p>A sequência tradicional de cores observada nesse fenômeno é:</p><ul><li>Vermelho;</li><li>Laranja;</li><li>Amarelo;</li><li>Verde;</li><li>Azul;</li><li>Anil;</li><li>Violeta.</li></ul><p>O arco-íris é outro exemplo de dispersão da luz. Nesse caso, as gotículas de água presentes na atmosfera contribuem para separar as diferentes componentes da luz solar.</p><h3>8.1. Por que enxergamos as cores dos objetos?</h3><p>A cor que percebemos em um objeto depende da luz que chega até nossos olhos depois de interagir com sua superfície.</p><p>Um objeto vermelho, por exemplo, costuma refletir mais intensamente a luz correspondente à região vermelha do espectro visível e absorver parte significativa das demais componentes.</p><p>Já um objeto branco reflete uma grande parte da luz visível que recebe, enquanto um objeto preto absorve grande parte dela.</p><p>Portanto, a cor percebida não depende apenas do objeto, mas também da iluminação e das características da visão humana.</p><h2>9. A relação entre Óptica e Ondulatória</h2><p>Ao estudar Óptica, percebemos que a luz apresenta características de uma onda eletromagnética. Ela possui frequência, comprimento de onda e velocidade de propagação.</p><p>Essas grandezas seguem a relação:</p><div class="formula">v = λ · f</div><p>No vácuo, a velocidade da luz é representada pela letra <em>c</em> e possui valor aproximado de:</p><div class="formula">c = 3,0 × 10<sup>8</sup> m/s</div><p>Assim:</p><div class="formula">c = λ · f</div><p>Essa relação permite compreender que diferentes cores da luz visível correspondem a diferentes frequências e comprimentos de onda.</p><p>Entretanto, o estudo da luz não termina na Óptica Clássica. Ao longo do desenvolvimento da Física, os cientistas descobriram fenômenos que não podiam ser explicados completamente pelo modelo ondulatório clássico.</p><p>Um desses problemas estava relacionado à maneira como os corpos aquecidos emitem radiação. Essa questão foi fundamental para o surgimento da Física Quântica.</p>
+          <div class="rodape-aba"><button type="button" class="btn-leitura" data-alvo="atividades">Fazer as atividades <i class="fa-solid fa-arrow-right"></i></button></div>
+        </div>
+
+        <div class="painel-aba" id="atividades" hidden data-total="10">
+          <h1 class="cap-titulo">Atividades — Capítulo 2</h1>
+          <p>Escolha uma alternativa em cada questão. A resposta e a explicação aparecem logo depois que você responde.</p>
+          <article class="questao">
+<h3>Questão 1</h3>
+<p class="enunciado">Por que a luz do Sol consegue chegar até a Terra?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Porque é uma onda mecânica</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Porque é uma onda eletromagnética e não precisa de meio material</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Porque o espaço está cheio de ar</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Porque é uma onda longitudinal</span></button></div>
+<p class="explicacao" hidden>A luz é radiação eletromagnética e consegue atravessar o vácuo.</p>
+</article><article class="questao">
+<h3>Questão 2</h3>
+<p class="enunciado">Um feixe formado por raios que se afastam uns dos outros durante a propagação é chamado de:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Paralelo</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Convergente</span></button><button type="button" class="opcao" data-ok="1"><b>C</b><span>Divergente</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Opaco</span></button></div>
+<p class="explicacao" hidden>Feixe divergente: os raios se afastam. No convergente eles se aproximam; no paralelo, seguem paralelos.</p>
+</article><article class="questao">
+<h3>Questão 3</h3>
+<p class="enunciado">O vidro fosco, que deixa passar claridade mas não permite ver nitidamente o outro lado, é um meio:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Transparente</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Translúcido</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Opaco</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Primário</span></button></div>
+<p class="explicacao" hidden>Meios translúcidos permitem a passagem de parte da luz, mas a espalham.</p>
+</article><article class="questao">
+<h3>Questão 4</h3>
+<p class="enunciado">A Lua é classificada como:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Fonte primária, pois emite luz própria</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Fonte secundária, pois reflete a luz do Sol</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Meio opaco que não reflete luz</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Meio transparente</span></button></div>
+<p class="explicacao" hidden>A Lua não emite luz visível própria; ela reflete parte da luz solar.</p>
+</article><article class="questao">
+<h3>Questão 5</h3>
+<p class="enunciado">Qual princípio da Óptica Geométrica explica a formação de sombras e o funcionamento da câmara escura?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Independência dos raios luminosos</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Reversibilidade dos raios luminosos</span></button><button type="button" class="opcao" data-ok="1"><b>C</b><span>Propagação retilínea da luz</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Dispersão da luz</span></button></div>
+<p class="explicacao" hidden>Se a luz se propaga em linha reta em meio homogêneo e transparente, podemos explicar sombras e a câmara escura.</p>
+</article><article class="questao">
+<h3>Questão 6</h3>
+<p class="enunciado">Dois feixes de lanterna se cruzam em um ambiente escuro e cada um segue normalmente. Isso ilustra o princípio da:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="1"><b>A</b><span>Independência dos raios luminosos</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Reversibilidade dos raios luminosos</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Propagação retilínea</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Refração</span></button></div>
+<p class="explicacao" hidden>Ao se cruzarem, os raios continuam suas trajetórias independentemente uns dos outros.</p>
+</article><article class="questao">
+<h3>Questão 7</h3>
+<p class="enunciado">A imagem formada em uma câmara escura de orifício é:</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Direta e maior</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Invertida em relação ao objeto</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Sempre desfocada</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Igual ao objeto, sem inversão</span></button></div>
+<p class="explicacao" hidden>Os raios cruzam no orifício: os de cima atingem a parte de baixo da tela, e vice-versa.</p>
+</article><article class="questao">
+<h3>Questão 8</h3>
+<p class="enunciado">Qual radiação do espectro eletromagnético tem frequências relativamente baixas e comprimentos de onda grandes?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Raios gama</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>Raios X</span></button><button type="button" class="opcao" data-ok="1"><b>C</b><span>Ondas de rádio</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Radiação ultravioleta</span></button></div>
+<p class="explicacao" hidden>As ondas de rádio têm baixa frequência e grande comprimento de onda; nos raios gama ocorre o oposto.</p>
+</article><article class="questao">
+<h3>Questão 9</h3>
+<p class="enunciado">Na sequência de cores da dispersão da luz, qual cor vem logo depois do azul?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="0"><b>A</b><span>Verde</span></button><button type="button" class="opcao" data-ok="1"><b>B</b><span>Anil</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>Violeta</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>Amarelo</span></button></div>
+<p class="explicacao" hidden>A sequência é: vermelho, laranja, amarelo, verde, azul, anil, violeta.</p>
+</article><article class="questao">
+<h3>Questão 10</h3>
+<p class="enunciado">Uma luz tem frequência de 5 × 10¹⁴ Hz. Usando c = 3 × 10⁸ m/s, qual é o seu comprimento de onda?</p>
+<div class="opcoes"><button type="button" class="opcao" data-ok="1"><b>A</b><span>6 × 10⁻⁷ m</span></button><button type="button" class="opcao" data-ok="0"><b>B</b><span>1,5 × 10⁶ m</span></button><button type="button" class="opcao" data-ok="0"><b>C</b><span>1,67 × 10⁻⁶ m</span></button><button type="button" class="opcao" data-ok="0"><b>D</b><span>6 × 10⁻⁶ m</span></button></div>
+<p class="explicacao" hidden>λ = c/f = (3 × 10⁸)/(5 × 10¹⁴) = 6 × 10⁻⁷ m (600 nm), na faixa da luz visível.</p>
+</article>
+          <div class="resultado" id="resultado" hidden></div>
+          <div class="rodape-aba">
+            <button type="button" class="btn-leitura" data-alvo="conteudo"><i class="fa-solid fa-arrow-left"></i> Rever conteúdo</button>
+            <button type="button" class="btn-leitura" id="refazer" hidden><i class="fa-solid fa-rotate-right"></i> Refazer</button>
+            <a class="btn-leitura" href="conteudo-3.html">Próximo capítulo <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="menu">
+      <a href="conteudos.html" class="menu-item ativo" style="--x: 20.05rem;" aria-current="page">
+        <span>CONTEÚDOS</span><i class="fa-solid fa-book"></i>
+      </a>
+      <a href="exercicios.html" class="menu-item" style="--x: 31.95rem;">
+        <span>EXERCÍCIOS</span><i class="fa-solid fa-list-check"></i>
+      </a>
+      <a href="trilha.html" class="menu-item" style="--x: 44.85rem;">
+        <span>TRILHA</span><i class="fa-solid fa-signs-post"></i>
+      </a>
+      <a href="index.html" class="menu-item" style="--x: 57.05rem;">
+        <span>HOME</span><i class="fa-solid fa-house"></i>
+      </a>
+      <a href="laboratorio.html" class="menu-item" style="--x: 69.15rem;">
+        <span>LABORATÓRIO</span><i class="fa-solid fa-flask"></i>
+      </a>
+      <a href="#" class="menu-item" style="--x: 82.25rem;">
+        <span>QUANTUM IA</span><i class="fa-solid fa-robot"></i>
+      </a>
+      <a href="perfil.html" class="menu-item" style="--x: 96.75rem;">
+        <span>PERFIL</span><i class="fa-solid fa-user"></i>
+      </a>
+      <span class="menu-indicador"></span>
+    </nav>
+
+  </main>
+
+  <script src="leitura.js"></script>
+</body>
+</html>

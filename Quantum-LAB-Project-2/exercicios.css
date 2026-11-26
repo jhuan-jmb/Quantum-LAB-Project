@@ -1,0 +1,147 @@
+
+.pagina-exercicios .menu-indicador {
+  left: 28.7rem;
+}
+
+/* abas mais compactas para caber as 5 */
+.pagina-exercicios .aba {
+  padding: 0 1.8rem;
+  font-size: 1.55rem;
+}
+
+.pagina-exercicios .questao .enunciado { margin-top: 0; }
+
+/* ---------- Verdadeiro / Falso ---------- */
+.vf {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.vf .opcao { width: auto; flex: 1; max-width: 26rem; }
+
+/* ---------- Cálculo ---------- */
+.linha-calc {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.campo {
+  height: 4.4rem;
+  padding: 0 1.8rem;
+  border: 0.2rem solid rgba(214, 188, 255, 0.5);
+  border-radius: 2.2rem;
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  font-size: 1.8rem;
+  outline: none;
+}
+
+.campo:focus-visible {
+  border-color: var(--ciano);
+  box-shadow: 0 0 0 0.2rem rgba(31, 211, 238, 0.35);
+}
+
+input.campo { width: 20rem; }
+
+.unidade {
+  min-width: 5rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.9rem;
+  color: var(--lilas);
+}
+
+.campo.certa { border-color: #3ddc97; background: rgba(61, 220, 151, 0.18); }
+.campo.errada { border-color: #ff6b81; background: rgba(255, 107, 129, 0.18); }
+.campo:disabled { opacity: 0.9; }
+
+.campo option { color: #1b0b33; }
+
+/* ---------- Associar ---------- */
+.linha-assoc {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.linha-assoc .termo {
+  flex: none;
+  width: 24rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.9rem;
+}
+
+.linha-assoc select.campo { flex: 1; min-width: 0; }
+
+.marca {
+  flex: none;
+  width: 2.6rem;
+  font-size: 2.2rem;
+  font-style: normal;
+}
+
+.marca.certa::before { content: "✔"; color: #3ddc97; }
+.marca.errada::before { content: "✘"; color: #ff6b81; }
+
+.rodape-ex { margin-top: 1.4rem; }
+
+/* ---------- Ordenar ---------- */
+.ordem {
+  list-style: none !important;
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.ordem li {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin: 0 !important;
+  padding: 0.6rem 1.2rem 0.6rem 1.4rem !important;
+  border: 0.2rem solid rgba(214, 188, 255, 0.4);
+  border-radius: 2.2rem;
+}
+
+.ordem .pos {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.ordem .txt { flex: 1; font-size: 1.8rem; }
+
+.seta {
+  flex: none;
+  width: 3.4rem;
+  height: 3.4rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--branco);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.seta:hover:not(:disabled) { background: rgba(255, 255, 255, 0.28); }
+.seta:disabled { opacity: 0.3; cursor: default; }
+.seta:focus-visible { outline: 0.2rem solid var(--ciano); outline-offset: 0.2rem; }
+
+.ordem li.certa { border-color: #3ddc97; background: rgba(61, 220, 151, 0.18); }
+.ordem li.errada { border-color: #ff6b81; background: rgba(255, 107, 129, 0.18); }
+
+.rodape-final { margin-top: 3rem; }
